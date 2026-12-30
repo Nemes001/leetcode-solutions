@@ -45,3 +45,15 @@ leetcode-solutions/
 ## Disclaimer
 
 Problem statements belong to LeetCode. This repo is for my own practice and reference.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/Nemes001/leetcode-solutions/tree/master/0001-two-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/Nemes001/leetcode-solutions/tree/master/0001-two-sum) |
+<!---LeetCode Topics End-->
