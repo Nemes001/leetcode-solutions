@@ -1,0 +1,47 @@
+# LeetCode Solutions
+
+My accepted LeetCode solutions, pushed automatically with [LeetHub](https://github.com/QasimWani/LeetHub) each time a submission is accepted.
+
+**LeetCode profile:** [Nemes001](https://leetcode.com/u/Nemes001/)
+
+## Progress
+
+| Difficulty | Solved |
+|---|---|
+| Easy | 0 |
+| Medium | 0 |
+| Hard | 0 |
+| **Total** | **0** |
+
+*Update these numbers from my LeetCode profile when I do a big batch of commits.*
+
+## Layout
+
+Each problem gets its own folder named `<number>-<problem-slug>/`, containing the solution file and a README with the problem statement. LeetHub creates these automatically, so the folder names follow LeetCode's own numbering and slugs.
+
+```
+leetcode-solutions/
+├── README.md
+├── 0001-two-sum/
+│   ├── README.md
+│   └── two-sum.cpp
+├── 0002-add-two-numbers/
+└── ...
+```
+
+## About these solutions
+
+- Most are in C++; a few may be in other languages, and each file's extension says which.
+- These are my accepted submissions as submitted, not rewritten for style. Some are not the most optimal approach.
+- Older solutions were added in batches after the fact, so commit dates don't always match when I first solved a problem.
+
+## Related repositories
+
+| Repo | What it is |
+|---|---|
+| [neetcode-150](https://github.com/Nemes001/neetcode-150) | Curated NeetCode 150 list, organized by pattern |
+| [cses-solutions](https://github.com/Nemes001/cses-solutions) | CSES Problem Set solutions by section |
+
+## Disclaimer
+
+Problem statements belong to LeetCode. This repo is for my own practice and reference.
