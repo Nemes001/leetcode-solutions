@@ -8,10 +8,10 @@ My accepted LeetCode solutions, pushed automatically with [LeetHub](https://gith
 
 | Difficulty | Solved |
 |---|---|
-| Easy | 0 |
+| Easy | 1 |
 | Medium | 0 |
 | Hard | 0 |
-| **Total** | **0** |
+| **Total** | **1** |
 
 *Update these numbers from my LeetCode profile when I do a big batch of commits.*
 
