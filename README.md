@@ -9,9 +9,9 @@ My accepted LeetCode solutions, pushed automatically with [LeetHub](https://gith
 | Difficulty | Solved |
 |---|---|
 | Easy | 3 |
-| Medium | 2 |
+| Medium | 4 |
 | Hard | 0 |
-| **Total** | **5** |
+| **Total** | **7** |
 
 *Update these numbers from my LeetCode profile when I do a big batch of commits.*
 
