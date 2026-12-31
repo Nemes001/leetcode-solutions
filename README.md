@@ -52,11 +52,13 @@ Problem statements belong to LeetCode. This repo is for my own practice and refe
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Nemes001/leetcode-solutions/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/Nemes001/leetcode-solutions/tree/master/0049-group-anagrams) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Nemes001/leetcode-solutions/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Nemes001/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0049-group-anagrams](https://github.com/Nemes001/leetcode-solutions/tree/master/0049-group-anagrams) |
 ## Linked List
 |  |
 | ------- |
@@ -74,6 +76,7 @@ Problem statements belong to LeetCode. This repo is for my own practice and refe
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Nemes001/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0049-group-anagrams](https://github.com/Nemes001/leetcode-solutions/tree/master/0049-group-anagrams) |
 ## Sliding Window
 |  |
 | ------- |
@@ -98,4 +101,8 @@ Problem statements belong to LeetCode. This repo is for my own practice and refe
 |  |
 | ------- |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Nemes001/leetcode-solutions/tree/master/0116-populating-next-right-pointers-in-each-node) |
+## Sorting
+|  |
+| ------- |
+| [0049-group-anagrams](https://github.com/Nemes001/leetcode-solutions/tree/master/0049-group-anagrams) |
 <!---LeetCode Topics End-->
