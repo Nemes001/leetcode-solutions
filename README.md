@@ -61,6 +61,7 @@ Problem statements belong to LeetCode. This repo is for my own practice and refe
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Nemes001/leetcode-solutions/tree/master/0002-add-two-numbers) |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/Nemes001/leetcode-solutions/tree/master/0116-populating-next-right-pointers-in-each-node) |
 ## Math
 |  |
 | ------- |
@@ -81,4 +82,20 @@ Problem statements belong to LeetCode. This repo is for my own practice and refe
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Nemes001/leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
+## Tree
+|  |
+| ------- |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/Nemes001/leetcode-solutions/tree/master/0116-populating-next-right-pointers-in-each-node) |
+## Depth-First Search
+|  |
+| ------- |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/Nemes001/leetcode-solutions/tree/master/0116-populating-next-right-pointers-in-each-node) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/Nemes001/leetcode-solutions/tree/master/0116-populating-next-right-pointers-in-each-node) |
+## Binary Tree
+|  |
+| ------- |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/Nemes001/leetcode-solutions/tree/master/0116-populating-next-right-pointers-in-each-node) |
 <!---LeetCode Topics End-->
