@@ -77,4 +77,8 @@ Problem statements belong to LeetCode. This repo is for my own practice and refe
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Nemes001/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Nemes001/leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
