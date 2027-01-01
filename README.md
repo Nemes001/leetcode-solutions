@@ -105,4 +105,12 @@ Problem statements belong to LeetCode. This repo is for my own practice and refe
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Nemes001/leetcode-solutions/tree/master/0049-group-anagrams) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Nemes001/leetcode-solutions/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Nemes001/leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
